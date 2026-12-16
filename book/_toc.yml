@@ -1,0 +1,56 @@
+# Table of contents — module ORDER lives here, not in filenames.
+# To renumber modules, change this file and the "Module N:" titles; filenames and labels stay stable.
+# Files named ail_*.md are shared modules imported from AI Literacy 2027 by scripts/import_ail_modules.py.
+# Never edit them here.
+format: jb-book
+root: intro
+parts:
+  - caption: Start Here
+    chapters:
+      - file: start_here
+  - caption: "Part 1 — AI Foundations"
+    chapters:
+      - file: ai_foundations
+      - file: ail_responsible_ai
+        sections:
+          - file: practice_ethics
+      - file: ail_prompt_engineering
+        sections:
+          - file: practice_prompting
+      - file: ail_context_engineering
+        sections:
+          - file: practice_context
+      - file: ail_agentic_ai
+        sections:
+          - file: practice_agents
+      - file: ail_foundation_models_tools
+        sections:
+          - file: practice_tools
+  - caption: "Part 2 — Pedagogical Integration"
+    chapters:
+      - file: pedagogical_integration
+      - file: role_definition
+      - file: progressive_integration
+      - file: productive_friction
+      - file: delegation_literacy
+      - file: verification_first
+      - file: hybrid_assessment
+      - file: transparency_accountability
+  - caption: "Part 3 — Instrumental Augmentation"
+    chapters:
+      - file: twai_framework
+      - file: educational_agents
+      - file: planning
+      - file: class_design
+      - file: assignments
+      - file: class_delivery
+      - file: student_support
+      - file: assessment_feedback
+      - file: reflection_improvement
+  - caption: Capstone
+    chapters:
+      - file: course_portfolio
+  - caption: Resources
+    chapters:
+      - file: tech_snapshot
+      - file: skills_library

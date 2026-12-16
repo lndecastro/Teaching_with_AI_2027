@@ -1,0 +1,88 @@
+{
+  "source_repository": "https://github.com/lndecastro/AI_Literacy_2027",
+  "source_label": "main, zip upload of 2026-12-16",
+  "imported_on": "2026-12-16",
+  "modules": [
+    {
+      "ail_file": "responsible_ai.md",
+      "ail_module": 5,
+      "twai_file": "ail_responsible_ai.md",
+      "twai_module": 1,
+      "sha256": "6b9c965065a32b0b36ccb8199788080f5767e2241a4ab4b20fc4d516d7230bf9"
+    },
+    {
+      "ail_file": "prompt_engineering.md",
+      "ail_module": 6,
+      "twai_file": "ail_prompt_engineering.md",
+      "twai_module": 2,
+      "sha256": "11c908e6f5f2e0f5de0c2bb5a279e4710ec6fceacab7c981aa9cee2dcea989b6"
+    },
+    {
+      "ail_file": "context_engineering.md",
+      "ail_module": 8,
+      "twai_file": "ail_context_engineering.md",
+      "twai_module": 3,
+      "sha256": "cfba784dd7d1fbab53f9e84d443b6c03bbdb2d4e20b9a3e7a96a92b1ffce1711"
+    },
+    {
+      "ail_file": "agentic_ai.md",
+      "ail_module": 7,
+      "twai_file": "ail_agentic_ai.md",
+      "twai_module": 4,
+      "sha256": "cb0147facac32a266db7a0c25436cf2d2cdc334158f41f4919d90917fb0bcebb"
+    },
+    {
+      "ail_file": "foundation_models_tools.md",
+      "ail_module": 9,
+      "twai_file": "ail_foundation_models_tools.md",
+      "twai_module": 5,
+      "sha256": "a674b9b94168b82bf1c83dd722c28e5357cddcf25d69f6f73c6c2c626a421e35"
+    }
+  ],
+  "assets": [
+    {
+      "path": "data/FinancialSample.xlsx",
+      "sha256": "c3f17156ab7c192571ecfc742e88c16a4b7243a4d4b4a420fcb68dec44e10196"
+    },
+    {
+      "path": "data/WHO_Ethics_and_Governance_2025.pdf",
+      "sha256": "b85c025219cc483f1e05427290660f7c6cffc7830bf2e9f5af46e4045e011d41"
+    },
+    {
+      "path": "data/context_exercise.zip",
+      "sha256": "27298b95e8f91b3c8e025e386a199f32f252f3dda05751730fcc19f2ae6eaf72"
+    },
+    {
+      "path": "data/gao_25_107653.pdf",
+      "sha256": "2f0af933b3342291b8f77b744841e688f092ff2b0b92a2435eb51eb11cb44d3c"
+    },
+    {
+      "path": "images/AgentLoop.png",
+      "sha256": "0300ad78762014e5072fa3e58b25431083e46bd811101bcbaaedd4857894bb6f"
+    },
+    {
+      "path": "images/AutonomyScale.png",
+      "sha256": "82e1d40eb5942bb51295341560c7f6e3aeaa50f9a330ba7329a1fba78ee37c02"
+    },
+    {
+      "path": "images/ContextEngineering2027.png",
+      "sha256": "1360b1fb4c4de13b877a6d0a1bb0a34e80d2f9ab0d5c35173042754ba7a5f42f"
+    },
+    {
+      "path": "images/Figure_5_7_Bubble_Chart.jpg",
+      "sha256": "69a5092a4beb4bf2fb2169933acea9904e767f8df8c30fc3293f0ffbcb873f71"
+    },
+    {
+      "path": "images/IterativePrompt.png",
+      "sha256": "22a9f4b98fd15cbe8d3a3652bc01b8660dc42593af35c64caf0f9ffea49a93eb"
+    },
+    {
+      "path": "images/PromptAnatomy.png",
+      "sha256": "a70333ef15fc633bde301f274f2f8e313b700abf4490e2fb51c0218f3ebccaa6"
+    },
+    {
+      "path": "images/PromptTypes.png",
+      "sha256": "7ed458ab8e058d26556c0171da85b8297fde34f2d5512df5cb9a599fb5621ba3"
+    }
+  ]
+}
