@@ -6,7 +6,7 @@ Author: Leandro de Castro, Ph.D.
 
 A Jupyter Book that prepares faculty to design, deliver, and evaluate courses in which generative and agentic AI support learning instead of replacing it. It is organized by the Dual Pillar Framework: Pedagogical Integration (seven principles) and Instrumental Augmentation (the course ecosystem and the seven phases of the teaching workflow), on a common base of AI Foundations shared with AI Literacy 2027.
 
-**Live book:** https://lndecastro.github.io/Teaching_with_AI_2027/ (after GitHub Pages is enabled)
+**Live book:** https://lndecastro.github.io/Teaching_with_AI_2027/
 
 ## Structure
 
@@ -34,7 +34,7 @@ Open `book/_build/html/index.html` in a browser.
 
 ## Publish
 
-Every push to `main` builds the book and publishes it to GitHub Pages through `.github/workflows/deploy.yml`. GitHub Pages must be enabled once, under **Settings > Pages > Source: GitHub Actions**. Pushes to other branches and pull requests build the book without publishing. See `CONTRIBUTING.md` for editing rules.
+Every push to `main` builds the book and publishes it to GitHub Pages through `.github/workflows/deploy.yml`. Pushes to other branches and pull requests build the book without publishing. See `CONTRIBUTING.md` for editing rules.
 
 ## Maintenance scripts
 
