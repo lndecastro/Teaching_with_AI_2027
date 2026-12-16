@@ -68,7 +68,7 @@ Teaching with AI is guided by seven pedagogical principles. They are design guid
 | {ref}`11 <module-hybrid-assessment>` | Hybrid Assessment | How learning is assessed | Combine AI-supported work with independently demonstrated competence |
 | {ref}`12 <module-transparency>` | Transparency, Ethics, and Accountability | How AI use is made visible and governed | Include disclosure, auditability, and human approval |
 
-![The seven pedagogical principles shown as a cycle: define roles, integrate gradually, foster productive friction, develop literacy, verify results, adapt assessment, and ensure transparency, which leads back to defining roles. The principles are applied together, and each design decision can revisit earlier ones](images/AI_Integration_Pillars.png)
+![The seven pedagogical principles shown as a cycle: define roles, integrate gradually, create productive friction, develop literacy, verify results, adapt assessment, and ensure transparency, which leads back to defining roles. The principles are applied together, and each design decision can revisit earlier ones](images/AI_Integration_Pillars.png)
 
 ## How each Part 2 module is organized
 
