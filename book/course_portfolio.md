@@ -58,13 +58,21 @@ Part B has nine components. The first two describe the infrastructure of the cou
 Part C connects the two pillars and documents responsible use. It has four elements:
 
 1. **Principle-to-practice map.** A table that lists, for each of the seven principles, the Part B components in which it is applied, with one sentence on how. Each Part 3 module names its principles in its *Pedagogical lens* note; the map shows how they are applied in your course. A principle that appears in no component is a gap to be explained.
-2. **Responsible-use record.** The six questions of the {ref}`responsible-use checklist <responsible-use-checklist>`, answered with evidence for the portfolio as a whole and for each component that processes student information. For each such component, show that the privacy questions were answered **before** any data was shared with an AI tool, and name the approved tool or the anonymization or synthetic substitute that was used.
+2. **Responsible-use record.** The six questions of the {ref}`responsible-use checklist <responsible-use-checklist>`, answered with evidence for the portfolio as a whole and for each component that processes student information. For each such component, show that the privacy questions were answered **before** any data was shared with an AI tool, and name the FGCU-approved tool and use, or the synthetic substitute, that was used.
 3. **AI-use log.** A record of how you used AI to produce the portfolio itself: the tools, the main briefs, what you verified, and what you changed. Using AI to build the portfolio is expected; undisclosed use is not.
 4. **Reflective essay** (1,000 to 1,500 words). What changed in your course and why, which decisions you are least certain about, what evidence you will collect in the first offering to test them, and what you would advise a colleague who teaches a similar course.
 
-### Format
+### Format and template
 
-Submit the portfolio as a single document (PDF or a shared document link) with Parts A to C in order, plus an appendix folder with the supporting files: instructions, skill files, test suites and results, rubrics, and the unit materials. Keep the main document under about 12,000 words, excluding tables and appendices; the tables above define its sections. Instruments that live in an AI platform (the workspace, the tutor, and the skills) are submitted as exported instructions, knowledge-base inventories, screenshots, and test records, not as access to your account.
+Use the **portfolio submission template** from the start of the program: {download}`Word version <data/portfolio_template/portfolio_template.docx>` or {download}`Markdown version <data/portfolio_template/portfolio_template.md>`. The template lists every component of Parts A to C with its **minimum acceptable evidence**, that is, what a facilitator must see to score it at the Proficient level, and a suggested length.
+
+A concise, well-validated portfolio is preferable to a long one. Most portfolios need 5,000 to 8,000 words in the main document, excluding tables and appendices. Much of the content is tables, many of which you will already have built in the module activities. Text drafted with AI must be checked and revised by you and recorded in the AI-use log; a long, unverified AI-generated document scores lower than a short, validated one.
+
+Submit the portfolio as a single document (PDF or a shared document link) with Parts A to C in order, plus an appendix folder with the supporting files: instructions, skill files, test suites and results, rubrics, and the unit materials. Instruments that live in an AI platform (the workspace, the tutor, and the skills) are submitted as exported instructions, knowledge-base inventories, screenshots, and test records, not as access to your account.
+
+### Operated and simulated evidence
+
+Every activity has an accessible path that needs no paid tool, so every component of Part B can be completed in two ways. **Operated evidence** comes from configuring and running a real tool: a workspace, a tutor, an installed skill, or an agent that takes actions, in an FGCU-approved tool or a free tier. **Simulated evidence** comes from the accessible path: instructions pasted into a free assistant, a workflow run as separate conversations with you acting as each checkpoint, or a design on paper. Both are accepted, and both can pass. They do not show the same thing, however: a simulated agentic workflow demonstrates that you can delegate and supervise, but not that you can operate a real agent. The template therefore asks you to label the evidence type of each Part B component, and criterion 3 of the rubric reserves its Exemplary level for operated evidence.
 
 ## Assessment
 
@@ -74,22 +82,43 @@ The portfolio is assessed with the rubric below. The weights are set so that ped
 | --- | --- | ---: |
 | Pedagogical integration and alignment | Part A and the principle-to-practice map. Role statements, progression, friction, literacy, verification, hybrid assessment, and transparency are specific to the course, consistent with one another, and aligned with its learning outcomes | 30 |
 | Quality of educational deliverables | The unit, the interactive artifact, the assignment versions, and the delivery activity are accurate, accessible, and usable by students; their validation reports show the checks that were made | 20 |
-| AI integration and workflow design | The workspace, tutor, skills, and workflow are configured, tested, and supervised; autonomy levels and checkpoints match the risk of each task; the tool register and information boundary are complete | 15 |
+| AI integration and workflow design | The workspace, tutor, skills, and workflow are configured, tested, and supervised; autonomy levels and checkpoints match the risk of each task; the tool register and information boundary are complete; evidence is labeled as operated or simulated | 15 |
 | Responsible AI, privacy, and integrity | Data handling follows institutional rules; disclosure statements, approval records, and the integrity procedure are complete; the feedback workflow was calibrated and checked for bias; no AI detector is used as evidence of misconduct | 20 |
 | Evaluation, reflection, and sustainability | The nine-dimension evaluation, improvement log, maintenance plan, and reflective essay are honest and specific, and they name the evidence to be collected in the first offering | 15 |
 | **Total** | | **100** |
 | Responsible use | Scored separately, see below | **Pass / fail** |
 
+### Performance levels
+
+Facilitators score each criterion at one of four levels, and then choose a point value within the level's band. The descriptors below apply to all criteria; the criterion-specific notes follow.
+
+| Level | General descriptor | Pedagogical integration (30) | Educational deliverables (20) | AI integration and workflow (15) | Responsible AI (20) | Evaluation and reflection (15) |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Exemplary** | All components exceed the minimum evidence; decisions are justified, consistent, and specific to the course | 27–30 | 18–20 | 14–15 | 18–20 | 14–15 |
+| **Proficient** | All components meet the minimum evidence in the template; decisions are justified and consistent | 21–26 | 14–17 | 11–13 | 14–17 | 11–13 |
+| **Developing** | Most components meet the minimum evidence; some are generic, unjustified, or inconsistent with others | 12–20 | 8–13 | 6–10 | 8–13 | 6–10 |
+| **Insufficient** | Several components are missing or do not meet the minimum evidence | 0–11 | 0–7 | 0–5 | 0–7 | 0–5 |
+
+A portfolio at the Proficient level on every criterion scores at least 71 points, so meeting the minimum evidence everywhere is enough to pass the score requirement.
+
+Criterion-specific notes:
+
+1. **Pedagogical integration and alignment.** Exemplary entries show how the seven principles interact (for example, how the friction activity of Entry 3 is protected by the assessment design of Entry 6), not only that each one exists. Generic statements that could apply to any course are Developing.
+2. **Quality of educational deliverables.** Proficient deliverables are accurate and pass the validation the template requires; Exemplary deliverables also show revisions made in response to validation, accessibility review, or tests.
+3. **AI integration and workflow design.** Simulated evidence that meets the minimum can reach Proficient: it shows sound configuration, testing, autonomy decisions, and supervision. **Exemplary requires operated evidence** for the Course AI Tutor (B1) and for the skills and workflow (B2), such as test records and screenshots from a real tool, an installed skill, and an agent run with its log of checkpoints and corrections.
+4. **Responsible AI, privacy, and integrity.** Proficient work completes every disclosure, approval, and integrity element of the template; Exemplary work also explains how each was checked with students or colleagues, or against institutional sources with dates.
+5. **Evaluation, reflection, and sustainability.** Proficient work rates all nine dimensions with evidence and names what will be measured in the first offering; Exemplary work also states which of its own decisions it is least confident about and why.
+
 **Passing the capstone** requires both:
 
 1. **At least 70 of the 100 rubric points.**
-2. **A pass on the responsible-use criterion.** The portfolio passes this criterion when (a) the responsible-use record answers all six checklist questions with evidence; (b) no real, identifiable student record was shared with a tool that is not approved for it by the institution; (c) every student-facing AI component has a disclosure statement and a named, accountable instructor; and (d) the AI-use log of the portfolio is complete.
+2. **A pass on the responsible-use criterion.** The portfolio passes this criterion when (a) the responsible-use record answers all six checklist questions with evidence; (b) no FERPA-protected education records, including records with identifying or sensitive information removed, were submitted to an AI system unless the specific tool and use were explicitly approved by FGCU; (c) every student-facing AI component has a disclosure statement and a named, accountable instructor; and (d) the AI-use log of the portfolio is complete.
 
 A portfolio that fails the responsible-use criterion does not pass, whatever its score. A portfolio that does not meet either requirement may be **resubmitted once**, within **two weeks** of receiving feedback. To complete the program you also need an overall grade of at least 70% ({ref}`intro`).
 
 ```{admonition} The rubric criterion and the gate are different
 :class: note
-The 20-point criterion *Responsible AI, privacy, and integrity* measures how well responsible use is designed into the course: the quality of the disclosure, approvals, calibration, and integrity procedure. The pass/fail gate checks a minimum that every portfolio must meet, whatever its quality elsewhere. A portfolio can therefore score well on the criterion and still fail the gate, for example if a real student record was pasted into a consumer tool while building it.
+The 20-point criterion *Responsible AI, privacy, and integrity* measures how well responsible use is designed into the course: the quality of the disclosure, approvals, calibration, and integrity procedure. The pass/fail gate checks a minimum that every portfolio must meet, whatever its quality elsewhere. A portfolio can therefore score well on the criterion and still fail the gate, for example if a student record, even with names removed, was pasted into an unapproved tool while building it.
 ```
 
 ## Timeline
@@ -98,7 +127,7 @@ The portfolio grows with the program. A suggested pace is:
 
 | When | Work on the portfolio |
 | --- | --- |
-| During Part 1 | Collect the Practice deliverables: data classification, prompt library, knowledge base, tool decision, and first delegation brief |
+| During Part 1 | Download the portfolio template; collect the Practice deliverables: data classification, prompt library, knowledge base, tool decision, and first delegation brief |
 | During Part 2 | Draft Entries 1 to 7 of Part A, on the course track |
 | During Part 3 | Build Parts B1 to B9; revise Part A as you implement it |
 | Final two weeks | Write Part C, check every component against the rubric, run the tutor test suite one last time, and submit |

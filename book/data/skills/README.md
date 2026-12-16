@@ -11,7 +11,7 @@ Use a skill in one of three ways:
 3. Read it as a checklist and do the task yourself.
 
 All examples use the fictional course ENV 1101 and synthetic materials. Never run a skill on
-student records in a tool that FGCU has not approved for them.
+student records, even with names removed, unless FGCU has explicitly approved the tool and use.
 
 | Skill | Phase | Autonomy | Human approval |
 | --- | --- | --- | --- |

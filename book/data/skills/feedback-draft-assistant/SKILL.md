@@ -14,7 +14,8 @@ drafts comments; it never assigns grades.
 1. The assignment instructions and the rubric, with level descriptions.
 2. Two or three anchor examples with the instructor's levels and comments (calibration set).
 3. One submission, with names and identifiers removed.
-4. Confirmation that the tool is approved for student submissions, or that the submission is
+4. Confirmation that the institution has explicitly approved this tool and use for student
+   submissions (removing names is not sufficient at FGCU), or that the submission is
    synthetic.
 
 If input 4 is missing, stop and ask for it.

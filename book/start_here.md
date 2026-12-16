@@ -47,7 +47,7 @@ Turning off training or memory in a consumer AI tool is good practice, but it do
 
 ## 4. Never paste these into an unapproved AI tool
 
-- Student names, IDs, email addresses, grades, or identifiable work.
+- Student names, IDs, email addresses, grades, or work, including records with names and identifying details removed.
 - Accommodation, health, or disciplinary information about students.
 - Personnel matters and confidential institutional information.
 - Unpublished research data or anything under a non-disclosure agreement.

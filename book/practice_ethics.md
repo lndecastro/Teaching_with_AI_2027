@@ -10,7 +10,7 @@ The responsible-use checklist of {ref}`module-ethics` applies to everyone who us
 By the end of this page, you will be able to:
 
 - Explain when a teaching use of AI involves education records protected by FERPA, and which conditions allow an outside AI service to receive them.
-- Decide, for a given teaching task, whether to use approved tools, anonymized material, or synthetic material.
+- Decide, for a given teaching task, whether to use an approved tool, synthetic material, or no AI at all, within FGCU's rules.
 - Offer students a non-AI alternative and obtain consent where a course activity requires sharing their work with an AI tool.
 - Explain why an AI-writing detector score cannot serve as evidence in an integrity case, and name the evidence that can.
 
@@ -23,7 +23,7 @@ As a general rule, an institution may not disclose personally identifiable infor
 In practice, these conditions are met through an institutional contract, not by an individual instructor accepting a consumer tool's terms of service. This leads to the rule used throughout this book:
 
 ```{important}
-Identifiable student information goes only into AI tools that FGCU has approved for student data, and only when the task requires it. A consumer account, even with training turned off, is not an approved tool. When the task does not require identifiable data, anonymize it or use synthetic data instead.
+No FERPA-protected education records, including records with identifying or sensitive information removed, are submitted to an AI system unless FGCU has explicitly approved the specific tool and use. Even then, use only the data the task requires. A consumer account, even with training turned off, is not an approved tool. When no approved tool and use exist, use synthetic material.
 ```
 
 ## Three ways to handle student material
@@ -31,14 +31,14 @@ Identifiable student information goes only into AI tools that FGCU has approved 
 | Option | When to use it | What to watch |
 | --- | --- | --- |
 | **Approved tool** | The task requires identifiable data (for example, feedback returned to a named student through the LMS) and FGCU has approved the tool for that data | Use only the data the task needs; follow the tool's approved scope |
-| **Anonymized material** | The task needs real student work but not identities (for example, finding common misconceptions in last term's answers), **and** institutional rules allow it (at FGCU, see the warning below) | Remove names, IDs, and metadata, but also details that identify a student indirectly, such as a rare personal story in a small class |
+| **De-identified material, only with FGCU approval** | The task needs real student work but not identities (for example, finding common misconceptions in last term's answers), **and** FGCU has explicitly approved this tool and use. Removing identifiers does not, by itself, permit sharing at FGCU (see the warning below) | Remove names, IDs, and metadata, but also details that identify a student indirectly, such as a rare personal story in a small class |
 | **Synthetic material** | Practice, design, testing a tutor or a rubric, or any task that only needs realistic examples | Label it as synthetic; check that it reflects the variety of real students' work |
 
-Anonymization is harder than it appears. In a class of 15, a reflection that mentions a student's home country, job, or illness may identify that student even without a name. When in doubt, prefer synthetic material.
+Even where de-identified material is permitted, anonymization is harder than it appears. In a class of 15, a reflection that mentions a student's home country, job, or illness may identify that student even without a name. When in doubt, prefer synthetic material.
 
 ```{admonition} FGCU rule: anonymizing a record does not make it shareable
 :class: warning
-FGCU's [AI Guidance](https://www.fgcu.edu/generalcounsel/ai-guidance), published by the Office of the General Counsel, lists FERPA-protected records, such as student grades, among the information that must not be entered into AI tools, and it states that this applies even if sensitive parts are hidden or removed, or if the tool claims to be "safe" or a "closed system." The same page explains that AI tools used for work must be approved through Information Technology Services (ITS). At FGCU, therefore, the *anonymized material* option applies only to work that is no longer a student record (for example, a misconception you describe in your own words, or class-level results with no individual data) or to uses that FGCU has approved in writing for a specific tool. For everything else, use synthetic material. The page carries no date: check it before each offering, and record the date you checked it.
+FGCU's [AI Guidance](https://www.fgcu.edu/generalcounsel/ai-guidance), published by the Office of the General Counsel, lists FERPA-protected records, such as student grades, among the information that must not be entered into AI tools, and it states that this applies even if sensitive parts are hidden or removed, or if the tool claims to be "safe" or a "closed system." The same page explains that AI tools used for work must be approved through Information Technology Services (ITS). At FGCU, therefore, the *de-identified material* option applies only where FGCU has explicitly approved the specific tool and use. Material that is no longer a student record, such as a misconception you describe in your own words or class-level results with no individual data, is not covered by this restriction. For everything else, use synthetic material. The page carries no date: check it before each offering, and record the date you checked it.
 ```
 
 ## Consent and alternatives
@@ -63,7 +63,7 @@ If you plan to process students' work with an AI tool yourself, for example to d
 
 *Required · about 30 minutes*
 
-For each task, apply the six-question checklist and decide which option (approved tool, anonymized material, or synthetic material) fits, or whether AI should not be used at all. Justify each decision in two or three sentences.
+For each task, apply the six-question checklist and decide which option (approved tool, de-identified material with FGCU approval, or synthetic material) fits, or whether AI should not be used at all. Justify each decision in two or three sentences.
 
 1. Drafting individual feedback on 40 lab reports, which will be returned to students in Canvas.
 2. Identifying the three most common misconceptions in last term's final exam answers.

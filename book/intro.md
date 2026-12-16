@@ -112,7 +112,7 @@ The credit and test-out rules for Part 1 are confirmed in Canvas at the start of
 
 Every module of the program applies the six questions of the {ref}`responsible-use checklist <responsible-use-checklist>`, introduced in {ref}`module-ethics`. In teaching, they take a particular form, because instructors act on behalf of students and handle their data:
 
-- **Students' data belong to students.** Student records, grades, identifiable work, and any information covered by the Family Educational Rights and Privacy Act (FERPA) are never entered into an AI tool that the institution has not approved for that data. {ref}`practice-ethics` explains the rules and the alternatives.
+- **Students' data belong to students.** No education records protected by the Family Educational Rights and Privacy Act (FERPA), such as grades, submissions, or messages, including records with identifying or sensitive information removed, are submitted to an AI system unless FGCU has explicitly approved the specific tool and use. {ref}`practice-ethics` explains the rules and the alternatives.
 - **Instructor and student materials are kept apart.** Grading keys, exam answers, and instructor notes never enter a student-facing assistant, because a written instruction is not a security boundary ({ref}`module-agents`).
 - **Detectors are not evidence.** AI-writing detection is unreliable and more likely to flag non-native writers ({ref}`module-ethics`). Integrity concerns are addressed through assessment design and evidence of process, as taught in {ref}`module-hybrid-assessment` and {ref}`module-assessment`.
 - **Human judgment leads.** Grades, consequential decisions about students, and anything published to students require the instructor's approval.
@@ -160,6 +160,7 @@ This book was written through a human-led process in which large language models
 | --- | --- |
 | December 2026 | 2027 Edition created. Three parts with continuous numbering: Part 1 reuses AI Literacy 2027 Modules 5 to 9 with TwAI Practice pages; Part 2 turns the seven pedagogical principles into seven modules with cases; Part 3 adds a module on educational agents, skills, and workflows and rebuilds the Personalized Assistant on current capabilities; LLM-based authorship detection removed; capstone portfolio, Educational Technology Snapshot, and Skills Library added; AI Literacy authoring conventions and strict build adopted |
 | December 16, 2026 | Data-handling pages aligned with FGCU's AI Guidance (Office of the General Counsel): FERPA records are not entered into AI tools, even with sensitive parts removed, unless the tool and use are approved in writing. Educational Technology Snapshot, Skills Library (six skills), and capstone brief completed |
+| December 16, 2026 (review) | One FERPA rule used across the book and in the capstone's responsible-use gate; portfolio submission template with minimum acceptable evidence; performance levels in the capstone rubric; operated and simulated evidence distinguished in criterion 3 |
 | 2025 | First edition: Modules 0 to 8 |
 
 ```{note}

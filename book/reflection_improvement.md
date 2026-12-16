@@ -147,7 +147,7 @@ Reflection is more productive when shared. A short reflective post, a department
 
 ## 🛠 Activities
 
-Standardized track: use the ENV 1101 materials and synthetic feedback you write yourself (ten short anonymous comments). Course track: use anonymous feedback and aggregated results from your own course.
+Standardized track: use the ENV 1101 materials and synthetic feedback you write yourself (ten short anonymous comments). Course track: use aggregated results and anonymous course-evaluation comments from your own course, in a tool and use that FGCU permits for them.
 
 | Activity | Description | Status |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ Standardized track: use the ENV 1101 materials and synthetic feedback you write 
 ## Evaluate and use responsibly
 
 - **Verification step:** check every AI synthesis of feedback against a sample of the original comments before acting on it.
-- **Responsible-use check:** feedback and course data are about students; apply question 2 of the {ref}`responsible-use checklist <responsible-use-checklist>` before analyzing them with any tool, and use anonymized or aggregated data.
+- **Responsible-use check:** feedback and course data are about students; apply question 2 of the {ref}`responsible-use checklist <responsible-use-checklist>` before analyzing them with any tool; use aggregated results, or a tool and use that FGCU has explicitly approved ({ref}`practice-ethics`).
 
 ## Knowledge check
 

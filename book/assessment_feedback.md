@@ -135,7 +135,7 @@ Specialized AI grading and feedback tools, and LMS-embedded assistants that draf
 
 | Activity | Description | Status |
 | --- | --- | --- |
-| **A. Calibrate a feedback brief** | Grade the three synthetic lab reports yourself. Then run the feedback brief on each, compare levels and comments with yours, and revise the brief. Report agreement before and after revision. *Course track: use anonymized or synthetic work only.* | Required (graded) · about 60 min |
+| **A. Calibrate a feedback brief** | Grade the three synthetic lab reports yourself. Then run the feedback brief on each, compare levels and comments with yours, and revise the brief. Report agreement before and after revision. *Course track: use synthetic work, or real work only in a tool and use that FGCU has explicitly approved.* | Required (graded) · about 60 min |
 | **B. Bias probe** | Run the brief twice on report C, once as written and once with its grammar standardized but the content unchanged. Compare the feedback, and state what your result does and does not show. | Required · about 30 min |
 | **C. Self- and peer-assessment tools** | Generate and revise a self-assessment checklist and three peer-review prompts for one assignment. | Required · about 25 min |
 | **D. Integrity procedure** | Write your course's integrity review procedure using the five steps, and check it against the FGCU Student Code of Conduct. | Required · about 25 min |

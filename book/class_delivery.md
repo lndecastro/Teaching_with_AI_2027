@@ -131,7 +131,7 @@ AI can help instructors prepare and process live checks for understanding:
 - **Adaptive questioning:** the instructor prepares a branching sequence of questions with AI in advance, with a next question for each likely answer.
 
 ```{important}
-Live checks should be anonymous or use tools approved for student data. Do not paste identifiable student responses into an unapproved AI tool ({ref}`practice-ethics`).
+Live checks should be anonymous or run in tools that FGCU has approved for that use. Do not submit student responses to an AI system, even with names removed, unless FGCU has explicitly approved the tool and use ({ref}`practice-ethics`).
 ```
 
 ### Adapting pacing and methods
