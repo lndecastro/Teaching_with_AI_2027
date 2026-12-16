@@ -31,10 +31,15 @@ Identifiable student information goes only into AI tools that FGCU has approved 
 | Option | When to use it | What to watch |
 | --- | --- | --- |
 | **Approved tool** | The task requires identifiable data (for example, feedback returned to a named student through the LMS) and FGCU has approved the tool for that data | Use only the data the task needs; follow the tool's approved scope |
-| **Anonymized material** | The task needs real student work but not identities (for example, finding common misconceptions in last term's answers) | Remove names, IDs, and metadata, but also details that identify a student indirectly, such as a rare personal story in a small class |
+| **Anonymized material** | The task needs real student work but not identities (for example, finding common misconceptions in last term's answers), **and** institutional rules allow it (at FGCU, see the warning below) | Remove names, IDs, and metadata, but also details that identify a student indirectly, such as a rare personal story in a small class |
 | **Synthetic material** | Practice, design, testing a tutor or a rubric, or any task that only needs realistic examples | Label it as synthetic; check that it reflects the variety of real students' work |
 
 Anonymization is harder than it appears. In a class of 15, a reflection that mentions a student's home country, job, or illness may identify that student even without a name. When in doubt, prefer synthetic material.
+
+```{admonition} FGCU rule: anonymizing a record does not make it shareable
+:class: warning
+FGCU's [AI Guidance](https://www.fgcu.edu/generalcounsel/ai-guidance), published by the Office of the General Counsel, lists FERPA-protected records, such as student grades, among the information that must not be entered into AI tools, and it states that this applies even if sensitive parts are hidden or removed, or if the tool claims to be "safe" or a "closed system." The same page explains that AI tools used for work must be approved through Information Technology Services (ITS). At FGCU, therefore, the *anonymized material* option applies only to work that is no longer a student record (for example, a misconception you describe in your own words, or class-level results with no individual data) or to uses that FGCU has approved in writing for a specific tool. For everything else, use synthetic material. The page carries no date: check it before each offering, and record the date you checked it.
+```
 
 ## Consent and alternatives
 

@@ -159,6 +159,7 @@ This book was written through a human-led process in which large language models
 | Date | Change |
 | --- | --- |
 | December 2026 | 2027 Edition created. Three parts with continuous numbering: Part 1 reuses AI Literacy 2027 Modules 5 to 9 with TwAI Practice pages; Part 2 turns the seven pedagogical principles into seven modules with cases; Part 3 adds a module on educational agents, skills, and workflows and rebuilds the Personalized Assistant on current capabilities; LLM-based authorship detection removed; capstone portfolio, Educational Technology Snapshot, and Skills Library added; AI Literacy authoring conventions and strict build adopted |
+| December 16, 2026 | Data-handling pages aligned with FGCU's AI Guidance (Office of the General Counsel): FERPA records are not entered into AI tools, even with sensitive parts removed, unless the tool and use are approved in writing. Educational Technology Snapshot, Skills Library (six skills), and capstone brief completed |
 | 2025 | First edition: Modules 0 to 8 |
 
 ```{note}

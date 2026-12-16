@@ -39,7 +39,7 @@ Instructors work with four kinds of material, and each kind has a different rule
 | **Public** | Published papers, open textbooks, public web pages, the materials of this book | May be used with any tool, subject to copyright |
 | **Course materials you own** | Your syllabus, slides, assignment prompts, readings lists | May be used with approved tools; check the tool's training and retention settings |
 | **Instructor-only materials** | Grading keys, exam answers, rubric anchors, instructor notes | Only in your instructor-facing workspace; **never** in a student-facing assistant |
-| **Student data** | Names, IDs, grades, submissions, messages, accommodations, analytics | Only in tools FGCU has approved for student data, and only when the purpose requires it; otherwise anonymize or use synthetic data |
+| **Student data** | Names, IDs, grades, submissions, messages, accommodations, analytics | Only in tools FGCU has approved for that data, and only when the purpose requires it; otherwise use synthetic data. FGCU's guidance does not allow FERPA records in AI tools even with sensitive parts removed ({ref}`practice-ethics`) |
 
 ```{important}
 Turning off training or memory in a consumer AI tool is good practice, but it does **not** make that tool suitable for student records. Whether a tool may receive student data is decided by the institution, through its contracts and its data-classification rules, not by the user's settings. When in doubt, ask before you paste. {ref}`practice-ethics` explains how FERPA applies to AI tools.

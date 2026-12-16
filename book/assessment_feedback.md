@@ -24,7 +24,7 @@ By the end of this module, you will be able to:
 - Calibrate AI-drafted feedback against the instructor's own judgments, and review it for bias.
 - Use AI to support self- and peer-assessment.
 - Handle an integrity concern with process evidence, without AI detection.
-- Use AI to find class-wide patterns in anonymized work and feed them back into teaching.
+- Use AI to find class-wide patterns in aggregated results and approved data and feed them back into teaching.
 
 ## Part I — A supervised feedback workflow
 
@@ -37,7 +37,7 @@ Presented by Leo, Dr. de Castro's digital twin. The video link is added in Canva
 
 Student submissions are education records ({ref}`practice-ethics`). Before AI is used with them, three conditions must hold:
 
-1. **An approved tool:** the tool is approved by FGCU for student data, or the work is anonymized (names, IDs, metadata, and identifying details removed), or the exercise uses synthetic work.
+1. **An approved tool:** the tool is approved by FGCU, in writing, for student submissions, or the exercise uses synthetic work. At FGCU, removing names and identifying details does not by itself make a submission shareable with an AI tool (see the FGCU rule in {ref}`practice-ethics`).
 2. **Disclosure:** the course disclosure statement says that AI may draft feedback, that the instructor reviews every comment, and that grades are decided by the instructor ({ref}`module-transparency`).
 3. **A clear rubric:** AI-drafted feedback is only as consistent as the rubric it uses ({ref}`module-assignments`).
 
@@ -55,7 +55,7 @@ Student submissions are education records ({ref}`practice-ethics`). Before AI is
 **Brief: feedback draft**
 ```
 Role: you draft feedback for the instructor of [course], who will review and edit every comment.
-Inputs: the rubric; the assignment; one anonymized submission.
+Inputs: the rubric; the assignment; one submission (synthetic, or processed in an FGCU-approved tool).
 For each rubric criterion: (1) the level you believe the work meets, with the exact rubric descriptor;
 (2) a quotation from the submission that supports that level; (3) one strength; (4) one specific,
 actionable next step. Judge content, reasoning, and evidence; do not penalize grammar or style except
@@ -116,10 +116,10 @@ AI can still support integrity, in its design: reviewing assignments for vulnera
 
 ### Class-wide insights
 
-Feedback to individuals is one half of assessment; the other is what the whole class's work tells the instructor. AI can help find patterns in **anonymized** work or in aggregated results:
+Feedback to individuals is one half of assessment; the other is what the whole class's work tells the instructor. AI can help find patterns in aggregated results, and in excerpts of student work where FGCU has approved the tool for that use (otherwise, practice on the synthetic lab reports of this module):
 
 ```
-Below are anonymized excerpts from [n] submissions and the rubric levels assigned by the instructor.
+Below are excerpts from [n] submissions, with all identifying details removed, and the rubric levels assigned by the instructor.
 Identify the three most common misconceptions or weaknesses, with two short quotations each, and the
 rubric criteria they relate to. Suggest one in-class activity to address each. Do not speculate about
 individual students.
@@ -166,7 +166,7 @@ Specialized AI grading and feedback tools, and LMS-embedded assistants that draf
 5. Name the five steps of evidence-based integrity review.
 
 ```{dropdown} Answers
-1. An approved tool (or anonymized or synthetic work), disclosure in the course disclosure statement, and a clear rubric.
+1. An approved tool (or synthetic work), disclosure in the course disclosure statement, and a clear rubric.
 2. To calibrate: the instructor's independent judgments are the standard against which AI drafts are compared.
 3. It illustrates whether feedback varies with an irrelevant feature in those runs; it does not prove systematic bias, which requires many more runs and analysis.
 4. Because language models cannot reliably tell how a text was produced, detectors produce false positives and are biased against non-native writers, and detection-based cases fail without other evidence.

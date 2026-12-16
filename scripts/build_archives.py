@@ -1,6 +1,6 @@
 """Regenerate the downloadable ZIP archives from their source folders.
 
-Run from the repository root whenever a file in book/data/cases/, book/data/course_tutor_test/, or book/data/feedback_exercise/ changes:
+Run from the repository root whenever a file in book/data/cases/, book/data/course_tutor_test/, book/data/feedback_exercise/, or book/data/skills/ changes:
 
     python scripts/build_archives.py
 
@@ -18,6 +18,7 @@ ARCHIVES = [
     (DATA / "cases" / "1_education", DATA / "env1101_case.zip", "env1101_case"),
     (DATA / "course_tutor_test", DATA / "course_tutor_test.zip", "course_tutor_test"),
     (DATA / "feedback_exercise", DATA / "feedback_exercise.zip", "feedback_exercise"),
+    (DATA / "skills", DATA / "twai_skills_library.zip", "twai_skills_library"),
 ]
 
 for src, archive, top in ARCHIVES:

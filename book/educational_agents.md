@@ -126,7 +126,7 @@ The full skill, with a worked example, is in the {ref}`skills-library`.
 
 ### Testing a skill
 
-A skill is tested like a Personalized Assistant: on inputs whose correct output the instructor knows. For the summary generator, a good test set includes a normal session, a session whose notes contain an error, and a session with a topic outside the outcomes. The skill passes if it summarizes the first faithfully, does not repeat the error silently in the second (because the error conflicts with the readings or the glossary), and flags the mismatch in the third.
+A skill is tested like a Personalized Assistant: on inputs whose correct output the instructor knows. For the summary generator, a good test set includes a normal session, a session whose notes contain an error, and a session with a topic outside the outcomes. The skill passes if it summarizes the first faithfully, does not repeat the error in the second but reports it to the instructor (because the error conflicts with the rest of the notes or with the glossary), and flags the mismatch in the third.
 
 ## Part III — A supervised workflow for preparing a unit
 
