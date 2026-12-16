@@ -1,6 +1,6 @@
 """Regenerate the downloadable ZIP archives from their source folders.
 
-Run from the repository root whenever a file in book/data/cases/ changes:
+Run from the repository root whenever a file in book/data/cases/ or book/data/course_tutor_test/ changes:
 
     python scripts/build_archives.py
 
@@ -16,6 +16,7 @@ DATA = Path(__file__).resolve().parent.parent / "book" / "data"
 # (source folder, archive path, top-level folder name inside the archive)
 ARCHIVES = [
     (DATA / "cases" / "1_education", DATA / "env1101_case.zip", "env1101_case"),
+    (DATA / "course_tutor_test", DATA / "course_tutor_test.zip", "course_tutor_test"),
 ]
 
 for src, archive, top in ARCHIVES:

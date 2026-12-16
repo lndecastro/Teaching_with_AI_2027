@@ -172,5 +172,50 @@ def dual_pillar(fname="DualPillarFramework2027.png"):
     surf.write_to_png(f"{OUT}/{fname}")
 
 
+def workflow(fname="TeachingWorkflow2027.png"):
+    w, h = 1700, 600
+    surf, c = surface(w, h)
+    title(c, "The AI-Enhanced Teaching Workflow",
+          "Seven phases, each supported by the course ecosystem and supervised by the instructor")
+    phases = [
+        ("A", "Planning", "Module 15", "Outcomes, learners, AI policy, syllabus, AI integration map"),
+        ("B", "Class design", "Module 16", "Sessions, materials, interactive artifacts, validation"),
+        ("C", "Assignments", "Module 17", "AI-integration categories, authentic tasks, rubrics"),
+        ("D", "Delivery", "Module 18", "Active learning, AI in the classroom, live checks"),
+        ("E", "Student support", "Module 19", "Course AI Tutor, study resources, early support"),
+        ("F", "Assessment and feedback", "Module 20", "Supervised feedback, calibration, integrity review"),
+        ("G", "Reflection", "Module 21", "Ecosystem evaluation, improvement log, revision"),
+    ]
+    bw, gap, x0, y0, bh = 200, 32, 60, 120, 250
+    for i, (letter, name, mod, tasks) in enumerate(phases):
+        x = x0 + i * (bw + gap)
+        box(c, x, y0, bw, bh, "blue")
+        text_block(c, letter, x, y0 + 14, bw, 30, (0.18, 0.43, 0.64), "bold")
+        text_block(c, name, x + 10, y0 + 62, bw - 20, 18, INK, "bold")
+        text_block(c, mod, x, y0 + 128, bw, 14, MUTED)
+        text_block(c, tasks, x + 16, y0 + 158, bw - 32, 14, INK)
+        if i < len(phases) - 1:
+            arrow(c, x + bw + 4, y0 + bh / 2, x + bw + gap - 4, y0 + bh / 2)
+    # loop back from G to A
+    yl = y0 + bh + 26
+    xa = x0 + bw / 2
+    xg = x0 + 6 * (bw + gap) + bw / 2
+    c.set_source_rgb(*AXIS)
+    c.set_line_width(2)
+    c.move_to(xg, y0 + bh + 4)
+    c.line_to(xg, yl)
+    c.line_to(xa, yl)
+    c.stroke()
+    arrow(c, xa, yl, xa, y0 + bh + 6)
+    text_block(c, "Next offering: improvements feed the next planning cycle", xa, yl + 6, xg - xa, 14, MUTED)
+    box(c, x0, 465, 7 * bw + 6 * gap, 100, "green")
+    text_block(c, "Course ecosystem (Modules 13–14)", x0, 477, 7 * bw + 6 * gap, 18, INK, "bold")
+    text_block(c, "AI Workspace and knowledge base (instructor) · skills and supervised agents (instructor) · "
+               "Personalized Assistants and the Course AI Tutor (students) · tools and connectors (least privilege) · "
+               "artifacts (released after instructor approval)", x0 + 40, 509, 7 * bw + 6 * gap - 80, 14, MUTED)
+    surf.write_to_png(f"{OUT}/{fname}")
+
+
 if __name__ == "__main__":
     dual_pillar()
+    workflow()
