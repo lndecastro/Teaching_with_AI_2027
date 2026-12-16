@@ -88,7 +88,7 @@ Each module also contributes one entry to the **Pedagogical Integration Plan**, 
 
 *Required · about 30 minutes*
 
-1. Choose a learning activity you currently use in your course (course track), or the lab report of the fictional course ENV 1101 (standardized track; see `book/data/cases/1_education/` in the book's repository, or the [AI Literacy 2027 case materials](https://lndecastro.github.io/AI_Literacy_2027/case_studies.html)).
+1. Choose a learning activity you currently use in your course (course track), or the lab report of the fictional course ENV 1101 (standardized track; {download}`ENV 1101 case materials <data/env1101_case.zip>`).
 2. Describe how students could use AI, or an AI agent, to complete it.
 3. Answer the four questions of *Teaching when AI can perform the task* for this activity.
 4. Write a paragraph describing a redesigned activity in which AI supports thinking rather than replacing it.

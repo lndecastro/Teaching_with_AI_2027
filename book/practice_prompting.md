@@ -66,7 +66,7 @@ Each entry in the library records the brief, the model and date of the last test
 3. Run each brief twice, in new conversations, with the same input. Score both outputs against your success criteria and check at least one fact in each.
 4. Revise each brief once, based on what failed, and record the result in a library entry (brief, model, date, result, known failure).
 
-**Standardized track:** use the syllabus and rubric of the fictional course ENV 1101 from [AI Literacy 2027, Case 1](https://lndecastro.github.io/AI_Literacy_2027/case_studies.html) as input. **Course track:** use public materials from your own course.
+**Standardized track:** use the syllabus and rubric of the fictional course ENV 1101 from AI Literacy 2027, Case 1 ({download}`ENV 1101 case materials <data/env1101_case.zip>`), as input. **Course track:** use public materials from your own course.
 
 *Accessible path: any free chat assistant is sufficient.*
 

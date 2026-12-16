@@ -41,7 +41,7 @@ The **student-safe subset** is everything in the first three layers and the link
 3. Write the source-priority statement you will use in your workspace and in your Course AI Tutor.
 4. Ask an AI assistant three questions that the student-safe subset should answer and one that it should not, using only that subset as context. Record whether each answer was correct, correctly declined, or invented.
 
-**Standardized track:** use the [context exercise files of AI Literacy 2027](https://lndecastro.github.io/AI_Literacy_2027/context_engineering.html) (a fictional student services office with a current policy, an outdated one, a conflicting FAQ, and an unrelated document), together with the ENV 1101 case materials. **Course track:** use the public materials of your own course; do not include student work or records.
+**Standardized track:** use the {download}`context exercise files <data/context_exercise.zip>` of {ref}`module-context` (a fictional student services office with a current policy, an outdated one, a conflicting FAQ, and an unrelated document), together with the {download}`ENV 1101 case materials <data/env1101_case.zip>`. **Course track:** use the public materials of your own course; do not include student work or records.
 
 *Accessible path: paste the documents into any free chat assistant.*
 
